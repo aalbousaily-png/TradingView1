@@ -1,0 +1,4 @@
+cd ~/Downloads/tradingview-mcp
+git add src/http-server.js
+git commit -m "fix: add link headers, oauth endpoints, webmcp, content-signals"
+git push
